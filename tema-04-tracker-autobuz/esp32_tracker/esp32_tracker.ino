@@ -9,7 +9,7 @@ static const char* WIFI_PASSWORD = "yyyyyyy";
 
 static const char* MQTT_SERVER   = "control.aut.utcluj.ro";
 static const int   MQTT_PORT     = 11188;
-static const char* STUDENT_ID    = "Bogdan-Muresan"; // acelasi ca in STUDENT_ID din Java
+static const char* STUDENT_ID    = "muresan-bogdan"; // acelasi ca in STUDENT_ID din Java
 
 static const int  LED_PIN        = 8;
 static const bool LED_ACTIVE_LOW = true;
